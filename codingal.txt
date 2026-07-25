@@ -1,0 +1,1 @@
+File in write modeHi! I am Evyavan 10 yars oldFile in append mode\n I am a student of class 5th
